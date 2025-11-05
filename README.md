@@ -36,13 +36,11 @@ Cette application propose trois rôles principaux avec des fonctionnalités spé
 - *Base de données* : MySQL pour le stockage des produits, clients et commandes
 - *Serveur et déploiement* : Tomcat avec gestion locale via Laragon
 
+## 🚀 Objectif du projet
+Cette application a pour but de simplifier la gestion des ventes et la segmentation des clients, tout en offrant une solution intuitive, sécurisée et efficace pour les entreprises souhaitant centraliser leurs données commerciales et analyser leur clientèle.
+
 
 ## 📫 Contact
 
 Vous pouvez consulter mon profil LinkedIn pour en savoir plus sur mon parcours et mes projets :  
 [Safir Kawtar sur LinkedIn](https://www.linkedin.com/in/kawtar-safir-b4986434b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
-
-
-
-## 🚀 Objectif du projet
-Cette application a pour but de simplifier la gestion des ventes et la segmentation des clients, tout en offrant une solution intuitive, sécurisée et efficace pour les entreprises souhaitant centraliser leurs données commerciales et analyser leur clientèle.
