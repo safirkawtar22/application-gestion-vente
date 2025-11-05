@@ -37,6 +37,11 @@ Cette application propose trois rôles principaux avec des fonctionnalités spé
 - *Serveur et déploiement* : Tomcat avec gestion locale via Laragon
 
 
+## 📫 Contact
+
+Vous pouvez consulter mon profil LinkedIn pour en savoir plus sur mon parcours et mes projets :  
+[Safir Kawtar sur LinkedIn](https://www.linkedin.com/in/kawtar-safir-b4986434b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+
 
 
 ## 🚀 Objectif du projet
